@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WhatsApp BMI Chatbot</title>
+<link rel="stylesheet" href="bmi.css">
+</head>
+<body>
+
+<div class="phone">
+
+    <div class="header">
+
+    <div class="left">
+        🤖 BMI Assistant
+    </div>
+
+    <div class="right">
+
+        <span onclick="callDoctor()" title="Call">📞</span>
+
+        <span onclick="videoCall()" title="Video Call">📹</span>
+
+        <span title="Menu">⋮</span>
+
+    </div>
+
+
+</div>
+<div class="chat" id="chat"></div>
+<div class="input-area">
+    <input
+    type="text"
+    id="message"
+    placeholder="Type a message..."
+    autocomplete="off"
+    >
+    <button onclick="sendMessage()">➤</button>
+</div>
+</div>
+
+<script src="bmi.js"></script>
+
+</body>
+</html>
